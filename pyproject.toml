@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clawscan"
+version = "0.1.0"
+description = "Security scanner for OpenClaw ClawHub skills."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "rich>=13.7.0",
+  "click>=8.1.0",
+]
+authors = [
+  { name = "ClawScan Contributors" },
+]
+keywords = ["security", "clawhub", "openclaw", "scanner", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Developers",
+  "Topic :: Security",
+]
+
+[project.scripts]
+clawscan = "clawscan:main"
